@@ -30,8 +30,10 @@
       {
         "@context": "https://schema.org",
         "@type": "Organization",
+        "@id": "https://worldaauto.com/#organization",
         "name": "Worlda Global Auto",
         "url": "https://worldaauto.com/",
+        "logo": "https://worldaauto.com/assets/logo.png",
         "email": "sales01@worldaauto.com",
         "telephone": "+86-19943758588",
         "description": "B2B vehicle export gateway for new and used cars, luxury vehicles and electric trucks.",
@@ -41,6 +43,32 @@
           "https://www.facebook.com/WorldaGlobalAuto/",
           "https://www.tiktok.com/@worldaglobalauto",
           "https://vk.ru/id844651261"
+        ]
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://worldaauto.com/#website",
+            "url": "https://worldaauto.com/",
+            "name": "Worlda Global Auto",
+            "publisher": { "@id": "https://worldaauto.com/#organization" }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://worldaauto.com/#faq",
+            "mainEntity": [
+              { "@type": "Question", "name": "Which types of buyers do you work with?", "acceptedAnswer": { "@type": "Answer", "text": "We work with overseas vehicle dealers, importers, distributors, fleet operators and automotive trading companies. We support both trial orders and larger wholesale orders, depending on the vehicle model and destination market." } },
+              { "@type": "Question", "name": "What vehicles can you supply?", "acceptedAnswer": { "@type": "Answer", "text": "We supply Chinese brand new cars, international brand vehicles, used cars, luxury vehicles and electric trucks. Availability depends on the model, configuration, production year and current stock." } },
+              { "@type": "Question", "name": "Can I inspect the car before shipment?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You may come to Khorgos port to inspect vehicles in person before loading. Our on-site colleague will accompany you to check the cars, take videos and confirm their condition. If you cannot visit, we can provide full walkaround videos, VIN photos and loading footage for verification." } },
+              { "@type": "Question", "name": "What if there is a customs inspection at Khorgos?", "acceptedAnswer": { "@type": "Answer", "text": "We work with experienced local customs brokers at Khorgos. We fully cooperate with customs inspections and keep you updated throughout the process." } },
+              { "@type": "Question", "name": "Which shipping methods and markets do you support?", "acceptedAnswer": { "@type": "Answer", "text": "We support sea freight and TIR land transport depending on the destination, quantity, delivery schedule and customs route. Our main service markets include Russia, the Middle East, Central Asia, Africa and other regions." } },
+              { "@type": "Question", "name": "How can I start a wholesale inquiry?", "acceptedAnswer": { "@type": "Answer", "text": "Please send us the target model, model year, quantity, destination country or port and your expected purchase time. Our team will check availability and reply with vehicle options, pricing and shipping information." } }
+            ]
+          }
         ]
       }
     </script>

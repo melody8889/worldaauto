@@ -109,7 +109,7 @@
           pageUrl: "mercedes-s450.html"
         },
         {
-          slug: "Mercedes- GLS450",
+          slug: "mercedes-gls450",
           name: "Mercedes-Benz GLS450",
           subtitle: "2026 GLS450: Luxurious 7-seat large SUV, stable powertrain for wholesale supply",
           year: "2026",
@@ -250,7 +250,7 @@
           gallery: ["assets/products/mg-zs/1.png","assets/products/mg-zs/2.webp","assets/products/mg-zs/3.jpg","assets/products/mg-zs/main.png"]
         },
         {
-          slug: "Volkswagen Tiguan L Pro",
+          slug: "volkswagen-tiguan-l-pro",
           name: "Volkswagen Tiguan L Pro",
           subtitle: "New 2026 Volkswagen Tiguan L Pro Turbo Sport Utility",
           year: "2026",
@@ -733,14 +733,14 @@
           '<img class="' + listImageClass + '" src="' + (product.image || 'assets/category-composite.png') + '" alt="' + product.name + '">',
           '<div class="list-card-body">',
           '<p class="list-card-meta">' + category.shortTitle + '</p>',
-          '<h3><a class="card-title-link" href="' + (product.pageUrl || ('product.html?category=' + category.slug + '&item=' + product.slug)) + '">' + product.name + '</a></h3>',
+          '<h3><a class="card-title-link" href="' + ('vehicles/' + product.slug + '.html') + '">' + product.name + '</a></h3>',
           '<p>' + product.subtitle + '</p>',
           '<div class="list-card-specs">',
           '<span>' + product.year + '</span>',
           '<span>' + product.fuel + '</span>',
           '<span>' + product.transmission + '</span>',
           '</div>',
-          '<a class="card-action-link" href="' + (product.pageUrl || ('product.html?category=' + category.slug + '&item=' + product.slug)) + '">VIEW DETAILS | SEND INQUIRY</a>',
+          '<a class="card-action-link" href="' + ('vehicles/' + product.slug + '.html') + '">VIEW DETAILS | SEND INQUIRY</a>',
           '</div>',
           '</article>'
         ].join("");
@@ -784,7 +784,6 @@
         availability: product.stock && /sold|unavailable/i.test(product.stock)
           ? "https://schema.org/OutOfStock"
           : "https://schema.org/InStock",
-        price: "0",
         priceSpecification: {
           "@type": "PriceSpecification",
           priceCurrency: "USD",
@@ -1036,6 +1035,8 @@
     });
   });
 })();
+
+
 
 
 
